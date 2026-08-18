@@ -1,4 +1,4 @@
-const BASE = "http://127.0.0.1:10000";
+const BASE = "https://fake-news-detection-ypx8.onrender.com";
 
 export async function predictNews(text) {
   const res = await fetch(`${BASE}/api/predict`, {
